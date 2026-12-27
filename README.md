@@ -1,5 +1,7 @@
 # Erdős Problem #181: Explicit Lower Bound $R(Q_4, Q_4) \ge 26$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25678360.svg)](https://doi.org/10.5281/zenodo.25678360)
+
 ![Erdos #181 Social Preview](assets/social_preview.png)
 
 ## Headline Result
